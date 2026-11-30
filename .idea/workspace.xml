@@ -5,25 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b22b859f-591a-465a-be81-c5fe4de6611c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/log_mensagem_inadequada.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modelos/multilingual-toxicity-small/onnx/model_quantized.onnx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/modelos/multilingual-toxicity-small/tokenizer.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/ServidorELO.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/ServidorELO.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/api_support.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/executar_testes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_api_mensagens_enquetes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_api_rotas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_dominio_excecoes_permissao_canal.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_main_inicializacao.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_moderacao_caminhos.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_repositorios_usuario_membro.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app.db" beforeDir="false" afterPath="$PROJECT_DIR$/app.db" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/application/mensagem_service.py" beforeDir="false" afterPath="$PROJECT_DIR$/application/mensagem_service.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/domain/core/mensagem.py" beforeDir="false" afterPath="$PROJECT_DIR$/domain/core/mensagem.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/domain/core/permissoes.py" beforeDir="false" afterPath="$PROJECT_DIR$/domain/core/permissoes.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/infra/core/orm/mensagem_orm.py" beforeDir="false" afterPath="$PROJECT_DIR$/infra/core/orm/mensagem_orm.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/infra/core/repositories/mensagem_repo.py" beforeDir="false" afterPath="$PROJECT_DIR$/infra/core/repositories/mensagem_repo.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/deps/canal_deps.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/deps/canal_deps.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/routers/mensagem_router.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/routers/mensagem_router.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/schemas/mensagem_schemas.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/schemas/mensagem_schemas.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/support.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/support.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_api_e2e.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_api_e2e.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,37 +57,39 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.Cliente.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Servidor.executor&quot;: &quot;Run&quot;,
-    &quot;Python.executar.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;copilot.sensitive.folder.allow.file_read.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP&quot;: &quot;true&quot;,
-    &quot;copilot.sensitive.folder.allow.file_read.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/IFSP&quot;: &quot;true&quot;,
-    &quot;copilot.sensitive.folder.allow.file_read.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/frontend_elo&quot;: &quot;true&quot;,
-    &quot;copilot.sensitive.folder.allow.file_write.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/ClienteELO&quot;: &quot;true&quot;,
-    &quot;copilot.sensitive.folder.allow.file_write.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/ClienteELO/js&quot;: &quot;true&quot;,
-    &quot;copilot.sensitive.folder.allow.file_write.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/frontend_elo&quot;: &quot;true&quot;,
-    &quot;copilot.sensitive.folder.allow.file_write.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/frontend_elo/js&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Nicol/OneDrive/Desktop/Projetos Python/IFSP/ServidorELO&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Cliente.executor": "Run",
+    "Python.Servidor.executor": "Run",
+    "Python.executar.executor": "Run",
+    "Python.executar_testes.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "copilot.sensitive.folder.allow.file_read.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP": "true",
+    "copilot.sensitive.folder.allow.file_read.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/IFSP": "true",
+    "copilot.sensitive.folder.allow.file_read.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/frontend_elo": "true",
+    "copilot.sensitive.folder.allow.file_read.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/PecasModulares3DdeRPG/Gerador3D/test": "true",
+    "copilot.sensitive.folder.allow.file_write.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/ClienteELO": "true",
+    "copilot.sensitive.folder.allow.file_write.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/ClienteELO/js": "true",
+    "copilot.sensitive.folder.allow.file_write.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/frontend_elo": "true",
+    "copilot.sensitive.folder.allow.file_write.C:/Users/Nicol/OneDrive/Desktop/Projetos_Python/IFSP/frontend_elo/js": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/Nicol/OneDrive/Desktop/Projetos Python/IFSP/ServidorELO",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Nicol\OneDrive\Desktop\Projetos Python\IFSP\ELO2" />
     </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.executar_testes">
     <configuration name="Servidor" type="PythonConfigurationType" factoryName="Python" temporary="true">
       <module name="ELO2" />
       <option name="ENV_FILES" value="" />
@@ -122,8 +115,33 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="executar_testes" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="ServidorELO" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tests/executar_testes.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.executar_testes" />
         <item itemvalue="Python.Servidor" />
       </list>
     </recent_temporary>
