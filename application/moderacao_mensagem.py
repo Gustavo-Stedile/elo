@@ -86,6 +86,9 @@ class ModeradorMensagem:
             if float(probabilidade) >= limiar
         }
 
+    def preparar(self) -> None:
+        self._carregar_modelo()
+
     def registrar_se_inadequada(
         self,
         texto: str,

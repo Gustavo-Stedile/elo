@@ -11,10 +11,11 @@ Como alternativa, execute `python executar.py` na raiz do projeto. O script usa
 o ambiente virtual `.venv` quando ele existir; instale as dependências conforme
 o comando acima antes de iniciar a aplicação.
 
-Na primeira mensagem enviada, o backend baixa o modelo local
+Ao iniciar, o backend baixa o modelo local
 `Horizon-Labs/multilingual-toxicity-small` (checkpoint ONNX quantizado de cerca
-de 268 MB e tokenizer de cerca de 34 MB), com os arquivos verificados por
-SHA-256. As mensagens são avaliadas localmente; as que atingem o limiar de 0,5
+de 268 MB e tokenizer de cerca de 34 MB) se os arquivos ainda não estiverem
+baixados ou não passarem na verificação SHA-256. As mensagens são avaliadas
+localmente; as que atingem o limiar de 0,5
 (0,4 para ameaças e 0,3 para ataques a identidade, para compensar pontuações
 mais baixas em idiomas diferentes do inglês) em uma ou mais categorias são
 registradas em `log_mensagem_inadequada.txt` como JSON Lines. O arquivo fica na

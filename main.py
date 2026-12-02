@@ -320,6 +320,14 @@ app = FastAPI(
     version="1.0.0"
 )
 
+
+@app.on_event("startup")
+def preparar_modelo_moderacao():
+    from presentation.deps.canal_deps import preparar_moderacao_mensagem
+
+    preparar_moderacao_mensagem()
+
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://localhost:3000"],

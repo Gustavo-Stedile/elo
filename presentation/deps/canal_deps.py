@@ -20,6 +20,10 @@ from application.moderacao_mensagem import ModeradorMensagem
 _moderador_mensagem = ModeradorMensagem()
 
 
+def preparar_moderacao_mensagem() -> None:
+    _moderador_mensagem.preparar()
+
+
 def get_canal_service(
     db: Session = Depends(get_db),
     autorizacao: AutorizacaoService = Depends(get_autorizacao_service),

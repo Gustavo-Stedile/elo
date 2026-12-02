@@ -45,6 +45,12 @@ class AvaliacaoCaminhosTest(unittest.TestCase):
 
 
 class CarregarModeloTest(unittest.TestCase):
+    def test_preparar_carrega_o_modelo(self):
+        moderador = ModeradorMensagem(diretorio_modelo=Path("inexistente"))
+        with patch.object(moderador, "_carregar_modelo") as carregar:
+            moderador.preparar()
+        carregar.assert_called_once()
+
     def test_carrega_modelo_uma_unica_vez(self):
         moderador = ModeradorMensagem(diretorio_modelo=Path("inexistente"))
         with patch.object(moderador, "_baixar_se_necessario") as baixar, \

@@ -1,5 +1,6 @@
 import unittest
 from datetime import datetime, timedelta, timezone
+from unittest.mock import patch
 
 from tests import api_support
 from tests.api_support import ApiBase
@@ -7,6 +8,20 @@ from tests.api_support import ApiBase
 
 @unittest.skipUnless(api_support.DEPENDENCIAS, "dependências da API não instaladas")
 class MainInicializacaoTest(ApiBase):
+    def test_prepara_modelo_ao_iniciar(self):
+        import main
+        from presentation.deps import canal_deps
+
+        with patch.object(canal_deps, "_moderador_mensagem") as moderador:
+            callback = next(
+                callback
+                for callback in main.app.router.on_startup
+                if callback.__name__ == "preparar_modelo_moderacao"
+            )
+            callback()
+
+        moderador.preparar.assert_called_once()
+
     def _popular(self):
         import main
         from domain.core.permissoes import Permissao
