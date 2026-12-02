@@ -11,6 +11,13 @@ Como alternativa, execute `python executar.py` na raiz do projeto. O script usa
 o ambiente virtual `.venv` quando ele existir; instale as dependências conforme
 o comando acima antes de iniciar a aplicação.
 
+## Testes
+
+Os testes ficam em `tests/api`, `tests/services`, `tests/rules` e
+`tests/persistence`; os suportes compartilhados permanecem em `tests/`.
+Execute a suíte com `python -m unittest discover -s tests` ou use
+`python tests/executar_testes.py` para também gerar o relatório de cobertura.
+
 Ao iniciar, o backend baixa o modelo local
 `Horizon-Labs/multilingual-toxicity-small` (checkpoint ONNX quantizado de cerca
 de 268 MB e tokenizer de cerca de 34 MB) se os arquivos ainda não estiverem

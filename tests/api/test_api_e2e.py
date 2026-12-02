@@ -1,6 +1,6 @@
 """Teste ponta a ponta via HTTP (FastAPI + SQLAlchemy + SQLite temporário).
 
-Rodar na raiz do projeto:  python -m unittest tests.test_api_e2e -v
+Rodar na raiz do projeto:  python -m unittest tests.api.test_api_e2e -v
 É ignorado automaticamente se fastapi/httpx não estiverem instalados.
 """
 import unittest
