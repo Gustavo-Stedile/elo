@@ -6,17 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="b22b859f-591a-465a-be81-c5fe4de6611c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/application/moderacao_mensagem.py" beforeDir="false" afterPath="$PROJECT_DIR$/application/moderacao_mensagem.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/application/ra_resolver.py" beforeDir="false" afterPath="$PROJECT_DIR$/application/ra_resolver.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/infra/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/infra/database.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/routers/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/routers/__init__.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/routers/auth_router.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/routers/auth_router.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/routers/usuario_router.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/routers/usuario_router.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/presentation/security.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/security.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/api/test_api_rotas.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/api/test_api_rotas.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/persistence/test_repositorios_usuario_membro.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/persistence/test_repositorios_usuario_membro.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/services/test_servicos.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/services/test_servicos.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

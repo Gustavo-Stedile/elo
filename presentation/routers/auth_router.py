@@ -9,7 +9,6 @@ from presentation.security import create_access_token
 
 router = APIRouter(prefix="/auth", tags=["Usuário"])
 
-# TODO: Aplicar limitação de tentativas de login para reduzir ataques de força bruta sem revelar se a conta existe.
 @router.post("/")
 def login(
     payload: AuthSchema,
