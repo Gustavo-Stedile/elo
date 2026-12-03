@@ -18,6 +18,7 @@ class ResolvedorRA:
         if not valor:
             return None
 
+        # TODO: Validar o RA consultando uma fonte institucional oficial antes de associá-lo ao IFSP e à etapa 3.
         return DadosInstitucionaisRA(
             instituicao="IFSP",
             etapa_ensino=3,

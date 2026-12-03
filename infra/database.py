@@ -4,6 +4,7 @@ from sqlalchemy import create_engine, event
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
 DATABASE_URL = os.getenv("ELO_DATABASE_URL", "sqlite:///app.db")
+# TODO: Definir e testar uma rotina periódica de backup e restauração antes de usar dados persistentes em produção.
 
 _is_sqlite = DATABASE_URL.startswith("sqlite")
 

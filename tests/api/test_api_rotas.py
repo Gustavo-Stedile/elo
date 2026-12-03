@@ -6,6 +6,7 @@ from tests.api_support import ApiBase
 
 
 @unittest.skipUnless(api_support.DEPENDENCIAS, "dependências da API não instaladas")
+# TODO: Cobrir os ramos ainda não exercitados do usuario_router.py e aumentar sua cobertura acima do limite mínimo de 80%.
 class UsuarioAuthTest(ApiBase):
     def test_cadastro_login_e_consultas(self):
         r = self.c.get("/usuario/me", headers=self.ana)

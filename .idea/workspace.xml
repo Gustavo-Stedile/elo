@@ -5,43 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b22b859f-591a-465a-be81-c5fe4de6611c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/tests/api/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/api/test_api_e2e.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/api/test_api_mensagens_enquetes.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/api/test_api_rotas.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/api/test_main_inicializacao.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/persistence/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/persistence/test_database_migrations.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/persistence/test_permissao_global_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/persistence/test_permissao_objeto_repository.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/persistence/test_repositorios_usuario_membro.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/rules/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/rules/test_autorizacao.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/rules/test_dominio_excecoes_permissao_canal.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/services/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/services/test_avaliacao_mensagem.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/services/test_moderacao_caminhos.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/services/test_moderacao_mensagem.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/services/test_servicos.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/services/test_usuario_service.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/log_mensagem_inadequada.txt" beforeDir="false" afterPath="$PROJECT_DIR$/log_mensagem_inadequada.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_api_e2e.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_api_mensagens_enquetes.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_api_rotas.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_autorizacao.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_avaliacao_mensagem.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_database_migrations.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_dominio_excecoes_permissao_canal.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_main_inicializacao.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_moderacao_caminhos.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_moderacao_mensagem.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_permissao_global_repository.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_permissao_objeto_repository.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_repositorios_usuario_membro.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_servicos.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_usuario_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/moderacao_mensagem.py" beforeDir="false" afterPath="$PROJECT_DIR$/application/moderacao_mensagem.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/ra_resolver.py" beforeDir="false" afterPath="$PROJECT_DIR$/application/ra_resolver.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/infra/database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/routers/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/auth_router.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/routers/auth_router.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/usuario_router.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/routers/usuario_router.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/security.py" beforeDir="false" afterPath="$PROJECT_DIR$/presentation/security.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/api/test_api_rotas.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/api/test_api_rotas.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/persistence/test_repositorios_usuario_membro.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/persistence/test_repositorios_usuario_membro.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/services/test_servicos.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/services/test_servicos.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

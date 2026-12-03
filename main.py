@@ -323,11 +323,14 @@ app = FastAPI(
 
 @app.on_event("startup")
 def preparar_modelo_moderacao():
+    # TODO: Registrar no terminal o progresso de preparação, download e carregamento do modelo durante a inicialização.
+    # TODO: Definir e testar a contingência quando o modelo não puder ser baixado, sem rede e sem cópia local válida.
     from presentation.deps.canal_deps import preparar_moderacao_mensagem
 
     preparar_moderacao_mensagem()
 
 
+# TODO: Carregar a lista de origens do frontend por ambiente e manter uma allowlist explícita em produção.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://localhost:3000"],

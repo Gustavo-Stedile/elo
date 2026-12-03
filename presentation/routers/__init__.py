@@ -17,6 +17,7 @@ from presentation.routers.enquete_comunicado_router import (
 
 api_router = APIRouter()
 
+# TODO: Revisar RF010/RF011 da matriz: requisitos de eventos não foram encontrados implementados; decidir implementação ou exclusão formal do escopo.
 api_router.include_router(usuario_router)
 api_router.include_router(gremio_router)
 api_router.include_router(auth_router)
