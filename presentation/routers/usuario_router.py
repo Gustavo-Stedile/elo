@@ -77,6 +77,7 @@ def obter_usuario_logado(
             detail=str(e)
         )
 
+# TODO: Revisar autorização e minimização dos dados pessoais retornados ao consultar o perfil de outro usuário.
 @router.get("/{id}")
 def obter_usuario(
     id: int,

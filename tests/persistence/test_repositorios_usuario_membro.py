@@ -1,5 +1,6 @@
 import unittest
 
+# TODO: Ampliar testes de GremioRepository (87,27%) e UnitOfWork (88,89%), cobrindo também caminhos de falha e transações.
 from sqlalchemy import create_engine, event
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session

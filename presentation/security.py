@@ -1,6 +1,7 @@
 from datetime import datetime, timedelta, timezone
 import jwt
 
+# TODO: Obter a chave JWT de configuração segura por ambiente e planejar sua rotação; nunca usar segredo fixo em produção.
 SECRET_KEY = "0398YU108TH0FN341208NF028N208V4N"
 ALGORITHM = "HS256"
 ACESS_TOKEN_EXPIRE_MINUTES = 30

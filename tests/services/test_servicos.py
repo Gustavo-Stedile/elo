@@ -337,6 +337,7 @@ class PermissoesDeCanalTest(Base):
             self.novo_canal("geral")
 
 
+# TODO: Cobrir os ramos ainda não exercitados de application.autorizacao_service.py (85,94%), priorizando as decisões de autorização.
 class PermissoesDeGremioPorUsuarioTest(Base):
     def test_permissao_individual_no_gremio(self):
         with self.assertRaises(SemPermissaoErro):

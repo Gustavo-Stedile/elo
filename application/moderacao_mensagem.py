@@ -13,6 +13,7 @@ from tokenizers import Tokenizer
 MODELO_ID = "Horizon-Labs/multilingual-toxicity-small"
 REVISAO_MODELO = "a3c77222591af24ff81425c84146741c869f7835"
 MAXIMO_TOKENS = 512
+# TODO: Calibrar os limiares com um conjunto rotulado de mensagens em português e registrar métricas de falsos positivos e negativos.
 ROTULOS_E_LIMIARES = {
     "toxicidade": 0.5,
     "toxicidade_grave": 0.5,
@@ -99,6 +100,7 @@ class ModeradorMensagem:
         if not categorias:
             return
 
+        # TODO: Definir controle de acesso e prazo de retenção para os textos integrais registrados neste arquivo.
         registro = {
             "data_hora": datetime.now(timezone.utc).isoformat(),
             "autor_id": autor_id,
