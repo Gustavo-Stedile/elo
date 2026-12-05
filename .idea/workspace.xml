@@ -6,6 +6,114 @@
   <component name="ChangeListManager">
     <list default="true" id="b22b859f-591a-465a-be81-c5fe4de6611c" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/auth_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/autorizacao_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/canal_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/cargo_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/enquete_comunicado_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/excecoes_enquete_comunicado.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/auth_exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/autorizacao_exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/base.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/canal_exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/cargo_exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/gremio_exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/membro_gremio_exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/mensagem_exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/exceptions/usuario_exceptions.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/gremio_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/membro_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/mensagem_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/moderacao_mensagem.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/permissao_global_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/permissao_relacional_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/ra_resolver.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/application/usuario_service.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/autorizacao.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/canal.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/cargo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/comunicado.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/concessao_permissao.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/enquete.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/gremio.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/membro_cargo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/membro_gremio.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/mensagem.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/permissao_canal.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/permissao_global.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/permissao_objeto.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/permissoes.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/domain/core/usuario.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/executar.py" beforeDir="false" afterPath="$PROJECT_DIR$/executar.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/mappers/canal_mappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/mappers/cargo_mappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/mappers/enquete_comunicado_mappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/mappers/gremio_mappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/mappers/membro_gremio_mappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/mappers/mensagem_mappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/mappers/permissao_canal_mappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/mappers/usuario_mappers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/canal_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/cargo_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/comunicado_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/concessao_permissao_global_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/concessao_permissao_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/enquete_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/gremio_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/membro_cargo_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/membro_gremio_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/mensagem_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/permissao_canal_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/permissao_global_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/permissao_objeto_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/orm/usuario_orm.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/canal_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/cargo_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/enquete_comunicado_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/gremio_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/membro_gremio_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/mensagem_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/permissao_canal_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/permissao_global_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/permissao_objeto_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/core/repositories/usuario_repo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/database.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/database_migrations.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/infra/unit_of_work.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/deps/auth_deps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/deps/canal_deps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/deps/db_deps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/deps/enquete_comunicado_deps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/deps/gremio_deps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/deps/usuario_deps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/error_handlers.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/auth_router.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/canal_router.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/cargo_router.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/enquete_comunicado_router.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/gremio_router.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/membro_router.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/mensagem_router.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/routers/usuario_router.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/auth_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/canal_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/cargo_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/enquete_comunicado_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/gremio_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/membro_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/mensagem_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/permissao_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/schemas/usuario_schemas.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/presentation/security.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/executar_testes.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/executar_testes.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

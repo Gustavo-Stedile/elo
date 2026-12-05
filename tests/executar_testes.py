@@ -54,7 +54,7 @@ def _formatar_faixas(linhas):
 def _arquivos_fonte(raiz):
     arquivos = [raiz / nome for nome in ARQUIVOS_FONTE if (raiz / nome).exists()]
     for pacote in PACOTES_FONTE:
-        arquivos.extend(sorted((raiz / pacote).rglob("*.py")))
+        arquivos.extend(sorted((raiz / "src" / pacote).rglob("*.py")))
     return [a for a in arquivos if a.name != "__init__.py"]
 
 
@@ -201,6 +201,7 @@ def executar_testes():
     diretorio_testes = Path(__file__).resolve().parent
     raiz = diretorio_testes.parent
     sys.path.insert(0, str(raiz))
+    sys.path.insert(0, str(raiz / "src"))
     # Banco temporário: os testes nunca tocam no app.db do projeto.
     diretorio_temporario = tempfile.TemporaryDirectory(ignore_cleanup_errors=True)
     os.environ["ELO_DATABASE_URL"] = f"sqlite:///{diretorio_temporario.name}/testes.db"

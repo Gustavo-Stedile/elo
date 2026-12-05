@@ -333,7 +333,14 @@ def preparar_modelo_moderacao():
 # TODO: Carregar a lista de origens do frontend por ambiente e manter uma allowlist explícita em produção.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://localhost:3000"],
+    allow_origins=[
+        origem.strip()
+        for origem in os.getenv(
+            "ELO_CORS_ORIGINS",
+            "http://localhost:5173,http://localhost:3000",
+        ).split(",")
+        if origem.strip()
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
